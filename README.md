@@ -2,6 +2,8 @@
 
 This repository contains wireframe mockups for the **Athlete's Edge** ecommerce experience, covering key customer and internal operations screens.
 
+![Athlete's Edge customer and admin screens](docs/demo.gif)
+
 ## Project Scope
 
 The mockups represent UI concepts for:
